@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>87dance</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="window">
+  <header class="topbar">
+    <div class="traffic"><span></span><span></span><span></span></div>
+    <nav class="tabs">
+      <button class="tab active" data-panel="gamePanel">게임</button>
+      <button class="tab" data-panel="aboutPanel">소개</button>
+    </nav>
+    <div class="brand">87DANCE</div>
+  </header>
+
+  <section class="content">
+    <section id="gamePanel" class="panel active">
+      <section id="lockScreen" class="screen active">
+        <div class="letter" data-letter="8">8</div><div class="letter" data-letter="7">7</div>
+        <div class="letter" data-letter="d">d</div><div class="letter" data-letter="a">a</div>
+        <div class="letter" data-letter="n">n</div><div class="letter" data-letter="c">c</div>
+        <div class="letter" data-letter="e">e</div>
+
+        <div class="lock-card">
+          <h1>87dance</h1>
+          <div class="slots">
+            <button class="slot" data-index="0"></button><button class="slot" data-index="1"></button>
+            <button class="slot" data-index="2"></button><button class="slot" data-index="3"></button>
+            <button class="slot" data-index="4"></button><button class="slot" data-index="5"></button>
+            <button class="slot" data-index="6"></button>
+          </div>
+          
+        </div>
+      </section>
+
+      <section id="characterScreen" class="screen">
+        <h2 class="title">캐릭터를 선택해 주세요</h2>
+        <div class="characters">
+          <button class="character" data-character="비더블루"><span class="icon">🌊</span><span class="name">비더블루</span></button>
+          <button class="character" data-character="최준영"><span class="icon">🐶</span><span class="name">최준영</span></button>
+          <button class="character" data-character="박성호"><span class="icon">🎸</span><span class="name">박성호</span></button>
+        </div>
+      </section>
+
+      <section id="gameScreen" class="screen">
+        <div class="game-card">
+          <div class="progress"><span id="progressBar"></span></div>
+          <div id="question" class="question"></div>
+          <div id="answers" class="answers"></div>
+          <div id="reply" class="reply"></div>
+          <button id="nextBtn" class="next">다음</button>
+        </div>
+      </section>
+    </section>
+
+    <section id="aboutPanel" class="panel">
+      <div class="about-card">
+        
+        <p>made with love</p>
+        <a class="instagram" href="https://www.instagram.com/vvhavvha/" target="_blank" rel="noopener noreferrer">@vvhavvha</a>
+      </div>
+    </section>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
